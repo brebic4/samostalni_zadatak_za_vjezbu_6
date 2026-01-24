@@ -1,0 +1,28 @@
+{
+  "name": "samostalni_zadatak_za_vjezbu_6",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brebic4/samostalni_zadatak_za_vjezbu_6.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/brebic4/samostalni_zadatak_za_vjezbu_6/issues"
+  },
+  "homepage": "https://github.com/brebic4/samostalni_zadatak_za_vjezbu_6#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "express-validator": "^7.3.1"
+  },
+  "type": "module",
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
